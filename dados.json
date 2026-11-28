@@ -1,5 +1,5 @@
 {
- "consultadoEm": "2026-11-28T11:45:24.845Z",
+ "consultadoEm": "2026-11-28T19:37:55.018Z",
  "estacoes": [
   {
    "codigo": "86879300",
@@ -11,12 +11,12 @@
     "inundacao": 1900
    },
    "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=27/11/2026&dataFim=29/11/2026",
-   "duracaoMs": 1358,
+   "duracaoMs": 1533,
    "ok": true,
-   "nivelCm": 1327,
-   "leituraEm": "2026-11-28T11:15:00.000Z",
-   "variacao1hCm": -11,
-   "chuva24hMm": 3
+   "nivelCm": 1332,
+   "leituraEm": "2026-11-28T19:15:00.000Z",
+   "variacao1hCm": 0,
+   "chuva24hMm": 0.6
   },
   {
    "codigo": "86720000",
@@ -28,12 +28,12 @@
     "inundacao": 1200
    },
    "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86720000&dataInicio=27/11/2026&dataFim=29/11/2026",
-   "duracaoMs": 1088,
+   "duracaoMs": 1003,
    "ok": true,
-   "nivelCm": 288,
-   "leituraEm": "2026-11-28T11:15:00.000Z",
-   "variacao1hCm": -3,
-   "chuva24hMm": 4
+   "nivelCm": 229,
+   "leituraEm": "2026-11-28T19:15:00.000Z",
+   "variacao1hCm": -11,
+   "chuva24hMm": 2.4
   },
   {
    "codigo": "86510000",
@@ -48,10 +48,10 @@
    "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86510000&dataInicio=27/11/2026&dataFim=29/11/2026",
    "duracaoMs": 1074,
    "ok": true,
-   "nivelCm": 420,
-   "leituraEm": "2026-11-28T11:15:00.000Z",
-   "variacao1hCm": -2,
-   "chuva24hMm": 2.6
+   "nivelCm": 320,
+   "leituraEm": "2026-11-28T19:15:00.000Z",
+   "variacao1hCm": -15,
+   "chuva24hMm": 1.8
   },
   {
    "codigo": "86472600",
@@ -63,12 +63,12 @@
     "inundacao": 1500
    },
    "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86472600&dataInicio=27/11/2026&dataFim=29/11/2026",
-   "duracaoMs": 1997,
+   "duracaoMs": 1242,
    "ok": true,
-   "nivelCm": 428,
-   "leituraEm": "2026-11-28T10:45:00.000Z",
-   "variacao1hCm": -3,
-   "chuva24hMm": 3.2
+   "nivelCm": 329,
+   "leituraEm": "2026-11-28T18:45:00.000Z",
+   "variacao1hCm": 2,
+   "chuva24hMm": 2.4
   }
  ],
  "avisos": {
