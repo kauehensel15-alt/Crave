@@ -3,129 +3,225 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CRAVE · Lajeado</title>
-<meta name="description" content="Nível do Rio Taquari, avisos e telefones de emergência para Lajeado e Vale do Taquari, com links para as fontes oficiais.">
+<title>CRAVE · A verdade chega primeiro</title>
+<meta name="description" content="Nível do Rio Taquari, avisos, câmera ao vivo e verificações para Lajeado e o Vale do Taquari, sempre com a fonte oficial de cada dado.">
+<meta name="theme-color" content="#0B1424">
+<meta property="og:title" content="CRAVE · Rio Taquari em Lajeado agora">
+<meta property="og:description" content="Nível do rio, avisos e verificações com fonte oficial. A verdade chega primeiro.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kauehensel15-alt.github.io/Crave/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cpath d='M60 6 L104 20 V56 C104 84 86 104 60 114 C34 104 16 84 16 56 V20 Z' fill='%23122036' stroke='%23EEF2F6' stroke-width='8'/%3E%3Cpath d='M41 76 L55 89 L82 63' fill='none' stroke='%2334C98A' stroke-width='14' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#F3F5F6; --surface:#FFFFFF; --ink:#13202A; --muted:#566673; --line:#D6DDE2;
-  --rio:#0A6C8F; --rio-soft:#E2F0F5;
-  --normal:#2E7D4F; --atencao:#B7791F; --alerta:#C2410C; --inundacao:#B91C1C;
-  --atencao-bg:#FDF3E1; --alerta-bg:#FDE9DF; --inundacao-bg:#FCE4E4; --normal-bg:#E5F2EA;
-}
-@media (prefers-color-scheme:dark){
-  :root{
-    --bg:#0D1419; --surface:#152029; --ink:#E6EDF2; --muted:#93A4B1; --line:#26343F;
-    --rio:#4DB3D6; --rio-soft:#123241;
-    --normal:#5CC48A; --atencao:#E9B24E; --alerta:#F2844E; --inundacao:#F26B6B;
-    --atencao-bg:#2E2412; --alerta-bg:#33190F; --inundacao-bg:#361414; --normal-bg:#12291D;
-  }
+  --noite:#0B1424; --painel:#122036; --painel2:#16243A; --linha:#26364E;
+  --texto:#EEF2F6; --suave:#9AA7B8;
+  --verde:#34C98A; --ambar:#F5A524; --vermelho:#EF5B5B; --laranja:#F2844E;
+  --verde-bg:rgba(52,201,138,.12); --ambar-bg:rgba(245,165,36,.13); --vermelho-bg:rgba(239,91,91,.13); --laranja-bg:rgba(242,132,78,.13);
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif}
-a{color:var(--rio)}
-.wrap{max-width:880px;margin:0 auto;padding:0 16px 48px}
-h1,h2,h3{font-family:"Barlow Condensed",sans-serif;letter-spacing:.01em;margin:0}
-.num{font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums}
-header.top{background:var(--rio);color:#fff}
-header.top .wrap{padding:18px 16px 16px;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
-header.top h1{font-size:34px;font-weight:700;line-height:1}
-header.top p{margin:4px 0 0;opacity:.85;font-size:14px}
-.sos{background:#fff;color:var(--rio);text-decoration:none;font-weight:600;padding:8px 12px;border-radius:6px;font-size:15px;white-space:nowrap}
-.sos b{font-family:"IBM Plex Mono",monospace}
-.aviso-geral{font-size:14px;color:var(--muted);margin:14px 0 0}
-section{margin-top:28px}
-.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:2px solid var(--ink);padding-bottom:4px;margin-bottom:12px}
-.sec-head h2{font-size:22px;font-weight:600;text-transform:uppercase}
-.sec-head small{color:var(--muted);font-size:13px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px}
-.principal{display:grid;grid-template-columns:1fr auto;gap:12px 24px;align-items:end}
-.principal .rotulo{font-family:"Barlow Condensed",sans-serif;font-size:18px;color:var(--muted);text-transform:uppercase}
-.principal .valor{font-size:56px;font-weight:600;line-height:1}
-.principal .valor span{font-size:22px;color:var(--muted);margin-left:4px}
-.selo{display:inline-block;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:18px;text-transform:uppercase;padding:4px 10px;border-radius:4px;border:2px solid currentColor}
-.s-normal{color:var(--normal);background:var(--normal-bg)}
-.s-atencao{color:var(--atencao);background:var(--atencao-bg)}
-.s-alerta{color:var(--alerta);background:var(--alerta-bg)}
-.s-inundacao{color:var(--inundacao);background:var(--inundacao-bg)}
-.s-indisp{color:var(--muted);background:transparent}
-.meta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;color:var(--muted)}
-.meta b{color:var(--ink);font-weight:600}
-.regua{grid-column:1/-1;position:relative;height:30px;margin-top:6px}
-.regua .faixa{position:absolute;top:8px;height:10px;border-radius:2px}
-.regua .marca{position:absolute;top:0;width:3px;height:26px;background:var(--ink);border-radius:2px}
-.regua .lbl{position:absolute;top:20px;font-size:11px;color:var(--muted);transform:translateX(-50%);white-space:nowrap}
-.velho{grid-column:1/-1;border-left:4px solid var(--alerta);background:var(--alerta-bg);padding:10px 12px;font-size:15px}
-.velho b{color:var(--alerta)}
+html{background:var(--noite)}
+body{margin:0;background:var(--noite);color:var(--texto);font:16px/1.55 Inter,system-ui,sans-serif}
+a{color:var(--verde)}
+a:hover{color:var(--texto)}
+.wrap{max-width:960px;margin:0 auto;padding:0 18px}
+h1,h2,h3{font-family:Oswald,sans-serif;margin:0;letter-spacing:.01em}
+.num{font-family:"JetBrains Mono",monospace;font-variant-numeric:tabular-nums}
+
+/* Topo */
+.topo{border-bottom:1px solid var(--linha);background:linear-gradient(180deg,#0E1A2E 0%,var(--noite) 100%)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px;flex-wrap:wrap}
+.marca{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--texto)}
+.marca h1{font-size:40px;font-weight:700;letter-spacing:3px;line-height:1}
+.marca p{margin:2px 0 0;font-size:12px;font-weight:700;letter-spacing:2.5px;color:var(--verde);text-transform:uppercase}
+.sos{display:inline-flex;align-items:center;gap:10px;background:var(--vermelho);color:#fff;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:999px;font-size:15px;min-height:44px}
+.sos:hover{color:#fff;filter:brightness(1.08)}
+.sos b{font-family:"JetBrains Mono",monospace;font-size:18px}
+.faixa-aviso{background:var(--painel);border-bottom:1px solid var(--linha);font-size:14px;color:var(--suave)}
+.faixa-aviso .wrap{padding:10px 18px}
+.faixa-aviso b{color:var(--texto)}
+
+main{padding-bottom:56px}
+section{margin-top:36px}
+.cab{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.cab h2{font-size:26px;font-weight:600;text-transform:uppercase;letter-spacing:1px}
+.cab h2 .tag{color:var(--verde)}
+.cab small{color:var(--suave);font-size:13px}
+.card{background:var(--painel);border:1px solid var(--linha);border-radius:16px;padding:20px}
+
+/* Rio principal */
+.rio{display:grid;grid-template-columns:1fr auto;gap:14px 28px;align-items:end}
+.rio .rot{font-size:13px;font-weight:700;letter-spacing:2px;color:var(--suave);text-transform:uppercase}
+.rio .valor{font-family:Oswald,sans-serif;font-size:84px;font-weight:700;line-height:.95}
+.rio .valor span{font-size:30px;color:var(--suave);margin-left:6px}
+.situ{display:inline-block;font-family:Oswald,sans-serif;font-weight:600;font-size:20px;letter-spacing:1px;text-transform:uppercase;padding:8px 16px;border-radius:999px}
+.s-normal{color:var(--verde);background:var(--verde-bg)}
+.s-atencao{color:var(--ambar);background:var(--ambar-bg)}
+.s-alerta{color:var(--laranja);background:var(--laranja-bg)}
+.s-inundacao{color:var(--vermelho);background:var(--vermelho-bg)}
+.s-indisp{color:var(--suave);background:transparent;border:1px solid var(--linha)}
+.meta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px;color:var(--suave)}
+.meta b{color:var(--texto);font-weight:600}
+.regua{grid-column:1/-1;position:relative;height:40px;margin-top:4px}
+.regua .fx{position:absolute;top:10px;height:12px}
+.regua .fx:first-child{border-radius:6px 0 0 6px}
+.regua .fx.ult{border-radius:0 6px 6px 0}
+.regua .pino{position:absolute;top:2px;width:4px;height:28px;background:var(--texto);border-radius:2px;box-shadow:0 0 0 3px var(--noite)}
+.regua .lbl{position:absolute;top:26px;font-size:11px;color:var(--suave);transform:translateX(-50%);white-space:nowrap}
+.zap{grid-column:1/-1;justify-self:start;display:inline-flex;align-items:center;gap:8px;background:var(--verde);color:var(--noite);font-weight:700;text-decoration:none;padding:10px 16px;border-radius:999px;min-height:44px;font-size:15px}
+.zap:hover{color:var(--noite);filter:brightness(1.08)}
+.velho{grid-column:1/-1;border:1px solid var(--ambar);background:var(--ambar-bg);border-radius:10px;padding:10px 14px;font-size:15px}
+.velho b{color:var(--ambar)}
+
+/* Verificações */
+.feed{display:grid;gap:12px}
+.item{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:start;background:var(--painel);border:1px solid var(--linha);border-radius:14px;padding:16px 18px}
+.selo{grid-row:1/span 3;font-family:Oswald,sans-serif;font-weight:600;font-size:15px;letter-spacing:1px;text-transform:uppercase;padding:6px 12px;border-radius:8px;white-space:nowrap;text-align:center;min-width:132px}
+.v-conf{background:var(--verde);color:var(--noite)}
+.v-verif{background:var(--ambar);color:var(--noite)}
+.v-falso{background:var(--vermelho);color:#fff}
+.item h3{font-family:Inter,sans-serif;font-size:17px;font-weight:600;line-height:1.35}
+.item p{margin:0;color:var(--suave);font-size:14.5px}
+.item .fonte{font-size:13px;color:var(--suave)}
+.item .fonte b{color:var(--texto);font-weight:600}
+.exemplos-aviso svg{flex:none}
+.exemplos-aviso{display:flex;gap:10px;align-items:center;border:1px dashed var(--suave);border-radius:12px;padding:10px 14px;margin:18px 0 12px;font-size:14px;color:var(--suave)}
+.exemplos-aviso b{color:var(--texto)}
+.item.exemplo{border-style:dashed;background:transparent;position:relative}
+.item.exemplo::after{content:"EXEMPLO";position:absolute;top:10px;right:12px;font:700 11px/1 Inter,sans-serif;letter-spacing:2px;color:var(--suave);border:1px solid var(--linha);padding:4px 7px;border-radius:6px}
+.item.exemplo h3{padding-right:86px}
+.legenda{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--suave);margin-top:12px}
+.legenda span{display:inline-flex;align-items:center;gap:6px}
+.legenda i{width:10px;height:10px;border-radius:3px;display:inline-block}
+
+/* Câmera */
+.cam{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.cam iframe,.cam .cam-off{position:absolute;inset:0;width:100%;height:100%;border:0}
+.cam .cam-off{display:none;align-items:center;justify-content:center;text-align:center;padding:16px;background:var(--painel2);font-size:15px}
+.aovivo{position:absolute;top:12px;left:12px;z-index:2;display:flex;align-items:center;gap:6px;background:rgba(11,20,36,.82);border-radius:999px;padding:5px 11px;font-size:12px;font-weight:700;letter-spacing:1.5px;pointer-events:none}
+.aovivo i{width:8px;height:8px;border-radius:50%;background:var(--vermelho);animation:pisca 1.4s infinite}
+@keyframes pisca{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.aovivo i{animation:none}}
+.cam-cred{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--suave);margin-top:10px}
+
+/* Tabelas e listas */
 table{width:100%;border-collapse:collapse;font-size:15px}
-th{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;font-weight:600;color:var(--muted);text-align:left;font-size:14px;padding:6px 8px;border-bottom:1px solid var(--line)}
-td{padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--suave);text-align:left;padding:8px 10px;border-bottom:1px solid var(--linha)}
+td{padding:12px 10px;border-bottom:1px solid var(--linha);vertical-align:top}
+tr:last-child td{border-bottom:0}
 td.r,th.r{text-align:right}
 td.num{white-space:nowrap}
-.mini{font-size:12px;color:var(--muted);display:block}
-.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:currentColor;vertical-align:1px}
+.mini{font-size:12.5px;color:var(--suave);display:block}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:currentColor;vertical-align:0}
 .lista{list-style:none;margin:0;padding:0}
-.lista li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.lista li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--linha)}
 .lista li:last-child{border-bottom:0}
-.lista .tel{font-family:"IBM Plex Mono",monospace;font-weight:600;white-space:nowrap;text-decoration:none}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.nota{font-size:13px;color:var(--muted);margin:8px 0 0}
-.erro{color:var(--alerta)}
-.cam{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:6px;overflow:hidden}
-.cam iframe,.cam .cam-off{position:absolute;inset:0;width:100%;height:100%;border:0}
-.cam .cam-off{display:none;align-items:center;justify-content:center;text-align:center;padding:16px;color:#fff;background:#1b2730;font-size:15px}
-.cam .cam-off a{color:#7fd0ec}
-.cam-cred{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:8px}
-footer{margin-top:36px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
-@media (max-width:620px){
-  .principal{grid-template-columns:1fr}
-  .principal .valor{font-size:46px}
+.tel{font-family:"JetBrains Mono",monospace;font-weight:600;white-space:nowrap;text-decoration:none;background:var(--painel2);border:1px solid var(--linha);padding:6px 12px;border-radius:8px;color:var(--texto)}
+.tel:hover{border-color:var(--verde);color:var(--verde)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid2 h3{font-size:19px;font-weight:600;margin-bottom:4px}
+.nota{font-size:13px;color:var(--suave);margin:10px 0 0}
+.erro{color:var(--ambar)}
+
+footer{border-top:1px solid var(--linha);margin-top:48px}
+footer .wrap{padding:22px 18px 40px;font-size:13px;color:var(--suave)}
+footer .assin{display:flex;align-items:center;gap:10px;margin-bottom:10px;color:var(--texto);font-family:Oswald,sans-serif;font-size:18px;letter-spacing:2px}
+
+@media (max-width:680px){
+  .marca h1{font-size:32px}
+  .rio{grid-template-columns:1fr}
+  .rio .valor{font-size:64px}
   .grid2{grid-template-columns:1fr}
+  .item{grid-template-columns:1fr}
+  .selo{grid-row:auto;justify-self:start;min-width:0}
+  .item.exemplo h3{padding-right:0}
+  .item.exemplo::after{position:static;justify-self:start;order:-1}
 }
 </style>
 </head>
 <body>
-<header class="top">
+<header class="topo">
   <div class="wrap">
-    <div>
-      <h1>CRAVE</h1>
-      <p>Central Regional de Alerta e Verificação de Emergências · Lajeado e Vale do Taquari</p>
-    </div>
-    <a class="sos" href="tel:199">Emergência: Defesa Civil <b>199</b></a>
+    <a class="marca" href="./" aria-label="CRAVE, página inicial">
+      <svg width="58" height="58" viewBox="0 0 120 120" aria-hidden="true">
+        <path d="M60 6 L104 20 V56 C104 84 86 104 60 114 C34 104 16 84 16 56 V20 Z" fill="#122036" stroke="#EEF2F6" stroke-width="6" stroke-linejoin="round"/>
+        <path d="M34 38 C42 31 50 31 60 38 C70 45 78 45 86 38" fill="none" stroke="#F5A524" stroke-width="6" stroke-linecap="round"/>
+        <path d="M34 52 C42 45 50 45 60 52 C70 59 78 59 86 52" fill="none" stroke="#F5A524" stroke-width="6" stroke-linecap="round" opacity=".45"/>
+        <path d="M41 78 L55 91 L82 65" fill="none" stroke="#34C98A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div><h1>CRAVE</h1><p>A verdade chega primeiro</p></div>
+    </a>
+    <a class="sos" href="tel:199">Emergência · Defesa Civil <b>199</b></a>
   </div>
 </header>
+<div class="faixa-aviso"><div class="wrap"><b>Central Regional de Alerta e Verificação de Emergências · Lajeado e Vale do Taquari.</b> O CRAVE organiza informação oficial e mostra de onde veio cada número. Não substitui a Defesa Civil: em caso de risco, siga as orientações dela.</div></div>
 
 <main class="wrap">
-  <p class="aviso-geral">O CRAVE organiza informação oficial e mostra de onde veio cada número. Não substitui a Defesa Civil: em caso de risco, siga as orientações dela.</p>
 
   <section>
-    <div class="sec-head"><h2>Rio Taquari em Lajeado</h2><small id="consulta-rio">Consultando a ANA…</small></div>
-    <div class="card principal" id="principal" aria-live="polite">
-      <div><div class="rotulo">Estação Estrela / Lajeado</div><div class="valor num">–</div></div>
+    <div class="cab"><h2>Rio Taquari <span class="tag">· Lajeado</span></h2><small id="consulta-rio">Consultando a ANA…</small></div>
+    <div class="card rio" id="principal" aria-live="polite">
+      <div><div class="rot">Estação Estrela / Lajeado</div><div class="valor num">–</div></div>
     </div>
   </section>
 
   <section>
-    <div class="sec-head"><h2>Câmera ao vivo</h2><small>Av. Décio Martins Costa, Lajeado</small></div>
+    <div class="cab"><h2>Verificações <span class="tag">CRAVE</span></h2><small>gerado a partir dos dados oficiais desta página</small></div>
+    <div class="feed" id="feed" aria-live="polite"><div class="item"><span class="selo v-verif">Carregando</span><h3>Consultando as fontes oficiais…</h3></div></div>
+
+    <div class="exemplos-aviso" role="note">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16.5v.5"/></svg>
+      <span><b>Exemplos de demonstração, não são alertas reais.</b> Mostram como o CRAVE vai responder a boatos durante o piloto.</span>
+    </div>
+    <div class="feed">
+      <article class="item exemplo">
+        <span class="selo v-falso">Falso</span>
+        <h3>“O Taquari vai passar dos 38 metros esta noite, todo mundo tem que sair de casa.”</h3>
+        <p>Áudio sem autor compartilhado em grupos de bairro. Nenhuma fonte oficial confirma essa previsão e a Defesa Civil não emitiu ordem de saída.</p>
+        <span class="fonte">Conferido em: <b>ANA</b> (nível medido), <b>SGB</b> (boletim do SAH Taquari) e <b>Defesa Civil RS</b> (avisos)</span>
+      </article>
+      <article class="item exemplo">
+        <span class="selo v-verif">Em verificação</span>
+        <h3>“A ponte da BR-386 entre Lajeado e Estrela foi fechada.”</h3>
+        <p>Aguardando confirmação da concessionária ou da PRF. Até lá, ligue antes de sair: ViaSul 0800 000 0290 ou PRF 191.</p>
+        <span class="fonte">Prazo do CRAVE: <b>resposta em até 30 minutos</b>, com fonte e horário</span>
+      </article>
+      <article class="item exemplo">
+        <span class="selo v-conf">Confirmado</span>
+        <h3>“Defesa Civil abriu abrigos para famílias de áreas alagáveis.”</h3>
+        <p>Confirmado no canal oficial da Defesa Civil do município, com a lista de endereços e o horário de atendimento.</p>
+        <span class="fonte">Fonte: <b>Defesa Civil</b> · horário da publicação oficial</span>
+      </article>
+    </div>
+    <div class="legenda">
+      <span><i style="background:var(--verde)"></i>Confirmado: dado oficial, com fonte e horário</span>
+      <span><i style="background:var(--ambar)"></i>Em verificação: ainda sem fonte oficial</span>
+      <span><i style="background:var(--vermelho)"></i>Falso: desmentido por fonte oficial</span>
+    </div>
+  </section>
+
+  <section>
+    <div class="cab"><h2>Câmera <span class="tag">ao vivo</span></h2><small>Av. Décio Martins Costa, Lajeado</small></div>
     <div class="card">
       <div class="cam">
-        <iframe id="cam-video" src="https://www.youtube-nocookie.com/embed/LEz1auN3N8c?autoplay=1&mute=1&playsinline=1&enablejsapi=1"
+        <span class="aovivo" id="aovivo"><i></i>AO VIVO</span>
+        <iframe id="cam-video"
           title="Câmera ao vivo na Av. Décio Martins Costa, Lajeado (Documento A Hora)"
-          allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-        <div class="cam-off" id="cam-off"><div><b>A transmissão não está disponível agora.</b><br>Veja as câmeras direto no <a href="https://valevivo.app/camera-ao-vivo/av-decio-martins-costa-em-lajeado-2/" target="_blank" rel="noopener">Vale Vivo</a>.</div></div>
+          allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+        <div class="cam-off" id="cam-off"><div><b>A transmissão não está disponível agora.</b><br>Veja direto no <a href="https://valevivo.app/camera-ao-vivo/av-decio-martins-costa-em-lajeado-2/" target="_blank" rel="noopener">Vale Vivo</a>.</div></div>
       </div>
       <div class="cam-cred">
         <span>Imagem: <a href="https://www.youtube.com/@DocumentoAHora" target="_blank" rel="noopener">Documento A Hora</a>, via <a href="https://valevivo.app/camera-ao-vivo/av-decio-martins-costa-em-lajeado-2/" target="_blank" rel="noopener">Vale Vivo</a></span>
-        <span>Se a imagem parecer parada, confira no YouTube se a transmissão está "ao vivo".</span>
+        <a id="cam-yt" href="https://valevivo.app/camera-ao-vivo/av-decio-martins-costa-em-lajeado-2/" target="_blank" rel="noopener">Abrir em tela cheia</a>
       </div>
     </div>
   </section>
 
   <section>
-    <div class="sec-head"><h2>Rio acima</h2><small>estações a montante de Lajeado</small></div>
-    <div class="card" style="padding:4px 8px">
+    <div class="cab"><h2>Rio <span class="tag">acima</span></h2><small>estações a montante: a água chega a Lajeado depois</small></div>
+    <div class="card" style="padding:6px 10px">
       <table>
         <thead><tr><th>Estação</th><th class="r">Nível</th><th class="r">1 h</th><th>Situação</th></tr></thead>
         <tbody id="montante"><tr><td colspan="4"><span class="mini">Carregando…</span></td></tr></tbody>
@@ -135,9 +231,9 @@ footer{margin-top:36px;font-size:13px;color:var(--muted);border-top:1px solid va
   </section>
 
   <section>
-    <div class="sec-head"><h2>Avisos de tempo</h2><small id="consulta-avisos"></small></div>
+    <div class="cab"><h2>Avisos <span class="tag">de tempo</span></h2><small id="consulta-avisos"></small></div>
     <div class="card" id="avisos">Consultando o INMET…</div>
-    <div class="grid2" style="margin-top:12px">
+    <div class="grid2" style="margin-top:14px">
       <div class="card"><h3>Defesa Civil RS</h3>
         <ul class="lista">
           <li><a href="https://www.defesacivil.rs.gov.br/avisos-e-alertas" target="_blank" rel="noopener">Avisos e alertas</a></li>
@@ -157,11 +253,11 @@ footer{margin-top:36px;font-size:13px;color:var(--muted);border-top:1px solid va
   </section>
 
   <section>
-    <div class="sec-head"><h2>BR-386 e pontes</h2><small>sem dado automático</small></div>
+    <div class="cab"><h2>BR-386 <span class="tag">e pontes</span></h2><small>sem dado automático</small></div>
     <div class="card">
-      <p style="margin:0 0 8px">Não existe feed público oficial de bloqueios da BR-386. Antes de sair, confirme direto com a concessionária ou a PRF.</p>
+      <p style="margin:0 0 8px;color:var(--suave)">Não existe feed público oficial de bloqueios da BR-386. Antes de sair, confirme direto com a concessionária ou a PRF.</p>
       <ul class="lista">
-        <li><span>ViaSul (concessionária da BR-386), 0800 e WhatsApp</span><a class="tel" href="tel:08000000290">0800 000 0290</a></li>
+        <li><span>ViaSul (concessionária da BR-386), 0800</span><a class="tel" href="tel:08000000290">0800 000 0290</a></li>
         <li><span>Site da ViaSul</span><a href="https://rodovias.motiva.com.br/viasul/" target="_blank" rel="noopener">rodovias.motiva.com.br/viasul</a></li>
         <li><span>Polícia Rodoviária Federal</span><a class="tel" href="tel:191">191</a></li>
       </ul>
@@ -169,7 +265,7 @@ footer{margin-top:36px;font-size:13px;color:var(--muted);border-top:1px solid va
   </section>
 
   <section>
-    <div class="sec-head"><h2>Telefones úteis</h2></div>
+    <div class="cab"><h2>Telefones <span class="tag">úteis</span></h2></div>
     <div class="card">
       <ul class="lista">
         <li><span>Defesa Civil</span><a class="tel" href="tel:199">199</a></li>
@@ -180,34 +276,39 @@ footer{margin-top:36px;font-size:13px;color:var(--muted);border-top:1px solid va
       </ul>
     </div>
   </section>
-
-  <footer>
-    <p><b>Como os números são obtidos.</b> Nível e chuva: telemetria da ANA (Agência Nacional de Águas), leituras a cada 15 minutos, coletadas pelo CRAVE a cada 15 minutos. Cotas de atenção, alerta e inundação: SAH Taquari, Serviço Geológico do Brasil. Avisos: INMET. Todo dado mostra o horário da leitura; com mais de 3 horas, o site avisa que está desatualizado.</p>
-    <p>Projeto acadêmico do curso de Processos Gerenciais, IFSul Câmpus Lajeado.</p>
-  </footer>
 </main>
+
+<footer>
+  <div class="wrap">
+    <div class="assin">
+      <svg width="28" height="28" viewBox="0 0 120 120" aria-hidden="true"><path d="M60 6 L104 20 V56 C104 84 86 104 60 114 C34 104 16 84 16 56 V20 Z" fill="#122036" stroke="#EEF2F6" stroke-width="8" stroke-linejoin="round"/><path d="M41 76 L55 89 L82 63" fill="none" stroke="#34C98A" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      CRAVE
+    </div>
+    <p><b style="color:var(--texto)">Como os números são obtidos.</b> Nível e chuva: telemetria da ANA (Agência Nacional de Águas), leituras a cada 15 minutos, coletadas pelo CRAVE a cada 15 minutos. Cotas de atenção, alerta e inundação: SAH Taquari, Serviço Geológico do Brasil. Avisos: INMET. Todo dado mostra o horário da leitura; com mais de 3 horas, o site avisa que está desatualizado.</p>
+    <p>Projeto acadêmico do curso de Processos Gerenciais, IFSul Câmpus Lajeado.</p>
+  </div>
+</footer>
 
 <script>
 const LIMITE_VELHO_MS = 3 * 3600 * 1000;
-const NIVEIS = [
-  ['inundacao','Inundação'],['alerta','Alerta'],['atencao','Atenção'],
-];
-let dadosRio = null;
+const CAMERA_PADRAO = '8k8z5khJ46A';
+const NIVEIS = [['inundacao','Inundação'],['alerta','Alerta'],['atencao','Atenção']];
+let dados = null;
 
 const m = (cm) => (cm / 100).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const hora = (iso) => new Date(iso).toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
 function idade(iso) {
-  const ms = Date.now() - new Date(iso).getTime();
-  const min = Math.max(0, Math.round(ms / 60000));
+  const min = Math.max(0, Math.round((Date.now() - new Date(iso).getTime()) / 60000));
   if (min < 60) return `há ${min} min`;
   const h = Math.floor(min / 60);
   if (h < 48) return `há ${h} h ${min % 60} min`;
   return `há ${Math.floor(h / 24)} dias`;
 }
+const velho = (iso) => Date.now() - new Date(iso).getTime() > LIMITE_VELHO_MS;
 function situacao(e) {
-  if (!e.ok) return { cls: 's-indisp', txt: 'Sem leitura' };
-  for (const [k, txt] of NIVEIS) if (e.nivelCm >= e.cotas[k]) return { cls: 's-' + k, txt };
-  return { cls: 's-normal', txt: 'Abaixo da atenção' };
+  if (!e.ok) return { k: 'indisp', cls: 's-indisp', txt: 'Sem leitura' };
+  for (const [k, txt] of NIVEIS) if (e.nivelCm >= e.cotas[k]) return { k, cls: 's-' + k, txt };
+  return { k: 'normal', cls: 's-normal', txt: 'Abaixo da atenção' };
 }
 const MOTIVOS = {
   fonte_inacessivel: 'A ANA não respondeu agora.',
@@ -216,102 +317,148 @@ const MOTIVOS = {
 };
 const sinal = (v) => v == null ? '–' : (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toLocaleString('pt-BR') + ' cm';
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+// INMET manda "2026-12-01T00:00:00.000Z 23:59": a data vale como dia local, a hora vem separada.
+function dataAviso(s) {
+  const r = s && String(s).match(/(\d{4})-(\d{2})-(\d{2}).*?(\d{2}:\d{2})\s*$/);
+  return r ? `${r[3]}/${r[2]} às ${r[4]}` : (s || '?');
+}
 
 function regua(e) {
-  // Régua começa abaixo da cota de atenção para as faixas não se espremerem.
   const span = e.cotas.inundacao - e.cotas.atencao;
   const lo = Math.max(0, e.cotas.atencao - span * 1.5), hi = e.cotas.inundacao + span * 0.4;
   const pos = (v) => Math.min(100, Math.max(0, ((v - lo) / (hi - lo)) * 100));
   const a = pos(e.cotas.atencao), b = pos(e.cotas.alerta), c = pos(e.cotas.inundacao);
   return `<div class="regua" aria-hidden="true">
-    <div class="faixa" style="left:0;width:${a}%;background:var(--normal)"></div>
-    <div class="faixa" style="left:${a}%;width:${b - a}%;background:var(--atencao)"></div>
-    <div class="faixa" style="left:${b}%;width:${c - b}%;background:var(--alerta)"></div>
-    <div class="faixa" style="left:${c}%;width:${100 - c}%;background:var(--inundacao)"></div>
+    <div class="fx" style="left:0;width:${a}%;background:var(--verde)"></div>
+    <div class="fx" style="left:${a}%;width:${b - a}%;background:var(--ambar)"></div>
+    <div class="fx" style="left:${b}%;width:${c - b}%;background:var(--laranja)"></div>
+    <div class="fx ult" style="left:${c}%;width:${100 - c}%;background:var(--vermelho)"></div>
     <div class="lbl num" style="left:${a}%">${m(e.cotas.atencao)}</div>
     <div class="lbl num" style="left:${b}%">${m(e.cotas.alerta)}</div>
     <div class="lbl num" style="left:${c}%">${m(e.cotas.inundacao)}</div>
-    ${e.ok ? `<div class="marca" style="left:calc(${pos(e.nivelCm)}% - 1px)"></div>` : ''}
+    ${e.ok ? `<div class="pino" style="left:calc(${pos(e.nivelCm)}% - 2px)"></div>` : ''}
   </div>`;
 }
 
 function renderRio() {
-  if (!dadosRio) return;
-  const est = dadosRio.estacoes;
+  if (!dados) return;
+  const est = dados.estacoes;
   const p = est.find((e) => e.papel === 'principal');
   const s = situacao(p);
   const el = document.getElementById('principal');
   if (!p.ok) {
-    el.innerHTML = `<div><div class="rotulo">Estação ${esc(p.nome)}</div><div class="valor num">–</div></div>
-      <div><span class="selo s-indisp">Sem leitura</span></div>
+    el.innerHTML = `<div><div class="rot">Estação ${esc(p.nome)}</div><div class="valor num">–</div></div>
+      <div><span class="situ s-indisp">Sem leitura</span></div>
       <div class="velho"><b>Não foi possível ler a estação agora.</b> ${MOTIVOS[p.motivo] || ''} Consulte direto o <a href="https://www.sgb.gov.br/sace/taquari" target="_blank" rel="noopener">SAH Taquari (SGB)</a>.</div>`;
   } else {
-    const velho = Date.now() - new Date(p.leituraEm).getTime() > LIMITE_VELHO_MS;
     el.innerHTML = `
-      <div><div class="rotulo">Estação ${esc(p.nome)}</div>
+      <div><div class="rot">Estação ${esc(p.nome)}</div>
         <div class="valor num">${m(p.nivelCm)}<span>m</span></div></div>
-      <div><span class="selo ${s.cls}">${s.txt}</span></div>
-      ${velho ? `<div class="velho"><b>Dado desatualizado.</b> A última leitura é de ${hora(p.leituraEm)} (${idade(p.leituraEm)}). Confira a fonte ao vivo no <a href="https://www.sgb.gov.br/sace/taquari" target="_blank" rel="noopener">SAH Taquari (SGB)</a>.</div>` : ''}
+      <div><span class="situ ${s.cls}">${s.txt}</span></div>
+      ${velho(p.leituraEm) ? `<div class="velho"><b>Dado desatualizado.</b> A última leitura é de ${hora(p.leituraEm)} (${idade(p.leituraEm)}). Confira a fonte ao vivo no <a href="https://www.sgb.gov.br/sace/taquari" target="_blank" rel="noopener">SAH Taquari (SGB)</a>.</div>` : ''}
       ${regua(p)}
       <div class="meta">
         <span>Leitura: <b class="num">${hora(p.leituraEm)}</b> (${idade(p.leituraEm)})</span>
         <span>Última hora: <b class="num">${sinal(p.variacao1hCm)}</b></span>
         <span>Chuva 24 h: <b class="num">${p.chuva24hMm == null ? '–' : p.chuva24hMm.toLocaleString('pt-BR') + ' mm'}</b></span>
         <span>Fonte: <a href="${esc(p.fonteUrl)}" target="_blank" rel="noopener">ANA, estação ${p.codigo}</a></span>
-      </div>`;
+      </div>
+      ${velho(p.leituraEm) ? '' : `<a class="zap" href="https://wa.me/?text=${encodeURIComponent(`Rio Taquari em Lajeado: ${m(p.nivelCm)} m (${s.txt.toLowerCase()}), leitura oficial da ANA às ${hora(p.leituraEm)}. Confira antes de repassar: https://kauehensel15-alt.github.io/Crave/`)}" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v13"/></svg>
+        Mandar o dado verificado no WhatsApp</a>`}`;
   }
   document.getElementById('montante').innerHTML = est.filter((e) => e.papel === 'montante').map((e) => {
     const s = situacao(e);
     if (!e.ok) return `<tr><td>${esc(e.nome)}<span class="mini">ANA ${e.codigo}</span></td><td colspan="2"><span class="mini">${MOTIVOS[e.motivo] || 'Sem leitura.'}</span></td><td><span class="${s.cls}" style="background:none">${s.txt}</span></td></tr>`;
-    const velho = Date.now() - new Date(e.leituraEm).getTime() > LIMITE_VELHO_MS;
     return `<tr>
-      <td>${esc(e.nome)}<span class="mini"><a href="${esc(e.fonteUrl)}" target="_blank" rel="noopener">ANA ${e.codigo}</a> · ${hora(e.leituraEm)}${e.chuva24hMm == null ? '' : ' · chuva 24 h ' + e.chuva24hMm.toLocaleString('pt-BR') + ' mm'}${velho ? ' · <span class="erro">desatualizado</span>' : ''}</span></td>
+      <td>${esc(e.nome)}<span class="mini"><a href="${esc(e.fonteUrl)}" target="_blank" rel="noopener">ANA ${e.codigo}</a> · ${hora(e.leituraEm)}${e.chuva24hMm == null ? '' : ' · chuva 24 h ' + e.chuva24hMm.toLocaleString('pt-BR') + ' mm'}${velho(e.leituraEm) ? ' · <span class="erro">desatualizado</span>' : ''}</span></td>
       <td class="r num">${m(e.nivelCm)} m</td>
       <td class="r num">${sinal(e.variacao1hCm)}</td>
       <td><span class="${s.cls}" style="background:none"><span class="dot"></span>${s.txt}</span></td>
     </tr>`;
   }).join('');
-  const notas = est.filter((e) => e.nota).map((e) => esc(e.nota));
-  document.getElementById('nota-cotas').innerHTML = notas.join(' ');
-  document.getElementById('consulta-rio').textContent = `consultado ${hora(dadosRio.consultadoEm)}`;
+  document.getElementById('nota-cotas').innerHTML = est.filter((e) => e.nota).map((e) => esc(e.nota)).join(' ');
+  document.getElementById('consulta-rio').textContent = `consultado ${hora(dados.consultadoEm)}`;
+  renderFeed();
 }
 
-async function carregarRio() {
+// Verificações automáticas: só o que os dados oficiais desta página sustentam.
+function item(selo, titulo, texto, fonte) {
+  const cls = { conf: 'v-conf', verif: 'v-verif' }[selo];
+  const rot = { conf: 'Confirmado', verif: 'Em verificação' }[selo];
+  return `<article class="item"><span class="selo ${cls}">${rot}</span><h3>${titulo}</h3><p>${texto}</p><span class="fonte">${fonte}</span></article>`;
+}
+function renderFeed() {
+  if (!dados) return;
+  const out = [];
+  const p = dados.estacoes.find((e) => e.papel === 'principal');
+  if (!p.ok) {
+    out.push(item('verif', 'Nível do Taquari em Lajeado sem leitura nesta coleta', `${MOTIVOS[p.motivo] || ''} Até a próxima leitura, use o SAH Taquari do SGB.`, 'Fonte: <a href="https://www.sgb.gov.br/sace/taquari" target="_blank" rel="noopener">SAH Taquari (SGB)</a>'));
+  } else if (velho(p.leituraEm)) {
+    out.push(item('verif', `Último nível conhecido em Lajeado: ${m(p.nivelCm)} m`, `A leitura tem mais de 3 horas (${idade(p.leituraEm)}). Não trate como situação atual.`, `Fonte: <b>ANA, estação ${p.codigo}</b> · leitura de ${hora(p.leituraEm)}`));
+  } else {
+    const s = situacao(p);
+    const tend = p.variacao1hCm == null ? '' : p.variacao1hCm > 0 ? ` Subiu ${sinal(p.variacao1hCm)} na última hora.` : p.variacao1hCm < 0 ? ` Baixou ${sinal(p.variacao1hCm).replace('−', '')} na última hora.` : ' Estável na última hora.';
+    const titulo = s.k === 'normal'
+      ? `Rio Taquari em Lajeado a ${m(p.nivelCm)} m, abaixo da cota de atenção (${m(p.cotas.atencao)} m)`
+      : `Rio Taquari em Lajeado a ${m(p.nivelCm)} m: nível de ${s.txt.toLowerCase()}`;
+    out.push(item('conf', titulo, `Leitura oficial da telemetria.${tend}`, `Fonte: <b>ANA, estação ${p.codigo}</b> · leitura de ${hora(p.leituraEm)} · cotas do SGB`));
+  }
+  const sub = dados.estacoes.filter((e) => e.papel === 'montante' && e.ok && !velho(e.leituraEm) && e.variacao1hCm >= 20);
+  for (const e of sub) out.push(item('conf', `${esc(e.nome)} subindo rápido: ${sinal(e.variacao1hCm)} na última hora`, `A água de ${esc(e.nome)} chega a Lajeado horas depois. Acompanhe o nível principal.`, `Fonte: <b>ANA, estação ${e.codigo}</b> · leitura de ${hora(e.leituraEm)}`));
+  const av = dados.avisos;
+  if (av && av.ok) {
+    for (const a of av.avisos) out.push(item('conf', `INMET: aviso de ${esc((a.descricao || 'tempo').toLowerCase())} para Lajeado${a.severidade ? ' · ' + esc(a.severidade) : ''}`, `Vigência: de ${esc(dataAviso(a.inicio))} até ${esc(dataAviso(a.fim))}.`, `Fonte: <a href="https://avisos.inmet.gov.br/" target="_blank" rel="noopener">INMET</a> · consultado ${hora(dados.consultadoEm)}`));
+    if (!av.avisos.length) out.push(item('conf', 'Nenhum aviso ativo do INMET para Lajeado', 'Isso não exclui avisos da Defesa Civil: confira os links na seção de avisos.', `Fonte: <a href="https://avisos.inmet.gov.br/" target="_blank" rel="noopener">INMET</a> · consultado ${hora(dados.consultadoEm)}`));
+  }
+  document.getElementById('feed').innerHTML = out.join('');
+}
+
+function renderAvisos() {
+  const el = document.getElementById('avisos');
+  const d = dados.avisos;
+  document.getElementById('consulta-avisos').textContent = `INMET, consultado ${hora(dados.consultadoEm)}`;
+  if (!d || !d.ok) { el.innerHTML = `<span class="erro">O INMET não respondeu agora.</span> Veja em <a href="https://avisos.inmet.gov.br/" target="_blank" rel="noopener">avisos.inmet.gov.br</a>.`; return; }
+  if (!d.avisos.length) { el.innerHTML = `Nenhum aviso ativo do INMET para Lajeado nesta consulta. <span class="mini">Isso não exclui avisos da Defesa Civil: confira os links abaixo.</span>`; return; }
+  el.innerHTML = '<ul class="lista">' + d.avisos.map((a) => `<li><span><b>${esc(a.descricao || 'Aviso meteorológico')}</b>${a.severidade ? ' · ' + esc(a.severidade) : ''}<span class="mini">De ${esc(dataAviso(a.inicio))} até ${esc(dataAviso(a.fim))}</span></span><a href="https://avisos.inmet.gov.br/" target="_blank" rel="noopener">ver no INMET</a></li>`).join('') + '</ul>';
+}
+
+let camAtual = null;
+function renderCamera() {
+  const id = (dados && dados.camera && /^[A-Za-z0-9_-]{11}$/.test(dados.camera.videoId)) ? dados.camera.videoId : CAMERA_PADRAO;
+  if (id === camAtual) return;
+  camAtual = id;
+  document.getElementById('cam-video').src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&mute=1&playsinline=1&enablejsapi=1`;
+  document.getElementById('cam-yt').href = `https://www.youtube.com/watch?v=${id}`;
+}
+
+async function carregar() {
   try {
     const r = await fetch('dados.json?t=' + Date.now(), { cache: 'no-store' });
     if (!r.ok) throw new Error(r.status);
-    const d = await r.json();
-    dadosRio = d;
-    renderRio();
-    renderAvisos({ ...d.avisos, consultadoEm: d.consultadoEm });
+    dados = await r.json();
+    renderRio(); renderAvisos(); renderCamera();
   } catch {
     document.getElementById('consulta-rio').innerHTML = '<span class="erro">falha ao consultar; tentando de novo</span>';
-    if (!dadosRio) document.getElementById('avisos').innerHTML = `<span class="erro">Não foi possível consultar.</span> Veja em <a href="https://avisos.inmet.gov.br/" target="_blank" rel="noopener">avisos.inmet.gov.br</a>.`;
-    if (!dadosRio) document.getElementById('principal').innerHTML = `<div class="velho"><b>Não foi possível carregar os dados.</b> Consulte direto o <a href="https://www.sgb.gov.br/sace/taquari" target="_blank" rel="noopener">SAH Taquari (SGB)</a>.</div>`;
+    if (!dados) {
+      renderCamera();
+      document.getElementById('avisos').innerHTML = `<span class="erro">Não foi possível consultar.</span> Veja em <a href="https://avisos.inmet.gov.br/" target="_blank" rel="noopener">avisos.inmet.gov.br</a>.`;
+      document.getElementById('principal').innerHTML = `<div class="velho"><b>Não foi possível carregar os dados.</b> Consulte direto o <a href="https://www.sgb.gov.br/sace/taquari" target="_blank" rel="noopener">SAH Taquari (SGB)</a>.</div>`;
+      document.getElementById('feed').innerHTML = item('verif', 'Sem dados nesta consulta', 'Tentando de novo em alguns minutos.', 'Fonte: coleta do CRAVE');
+    }
   }
 }
 
-function renderAvisos(d) {
-  const el = document.getElementById('avisos');
-  try {
-    document.getElementById('consulta-avisos').textContent = `INMET, consultado ${hora(d.consultadoEm)}`;
-    if (!d.ok) { el.innerHTML = `<span class="erro">O INMET não respondeu agora.</span> Veja os avisos em <a href="https://avisos.inmet.gov.br/" target="_blank" rel="noopener">avisos.inmet.gov.br</a>.`; return; }
-    if (!d.avisos.length) { el.innerHTML = `Nenhum aviso ativo do INMET para Lajeado nesta consulta. <span class="mini">Isso não exclui avisos da Defesa Civil: confira os links abaixo.</span>`; return; }
-    el.innerHTML = '<ul class="lista">' + d.avisos.map((a) => `<li><span><b>${esc(a.descricao || 'Aviso meteorológico do INMET')}</b>${a.severidade ? ' · ' + esc(a.severidade) : ''}<span class="mini">Vigência: ${esc(a.inicio || '?')} até ${esc(a.fim || '?')}</span></span><a href="https://avisos.inmet.gov.br/" target="_blank" rel="noopener">ver no INMET</a></li>`).join('') + '</ul>';
-  } catch {
-    el.innerHTML = `<span class="erro">Falha ao consultar o INMET.</span> Veja em <a href="https://avisos.inmet.gov.br/" target="_blank" rel="noopener">avisos.inmet.gov.br</a>.`;
-  }
-}
-
-carregarRio();
-setInterval(carregarRio, 5 * 60 * 1000);
-setInterval(renderRio, 60 * 1000); // atualiza a idade do dado
+carregar();
+setInterval(carregar, 5 * 60 * 1000);
+setInterval(renderRio, 60 * 1000);
 
 // Câmera: se o YouTube avisar que o vídeo não está disponível, troca por um aviso.
 window.onYouTubeIframeAPIReady = function () {
   try {
     new YT.Player('cam-video', { events: { onError: function () {
       document.getElementById('cam-video').style.display = 'none';
+      document.getElementById('aovivo').style.display = 'none';
       document.getElementById('cam-off').style.display = 'flex';
     } } });
   } catch (e) {}

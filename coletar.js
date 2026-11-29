@@ -14,6 +14,10 @@ const MUNICIPIOS_IBGE = { '4311403': 'Lajeado' };
 
 const ANA_URL = 'https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos';
 const INMET_URL = 'https://apiprevmet3.inmet.gov.br/avisos/ativos';
+// Câmera ao vivo: o Vale Vivo mostra a transmissão do Documento A Hora. Quando a live
+// reinicia, o YouTube troca o código do vídeo; por isso o coletor lê o código atual na página.
+const CAMERA_PAGINA = 'https://valevivo.app/camera-ao-vivo/av-decio-martins-costa-em-lajeado-2/';
+const CAMERA_PADRAO = '8k8z5khJ46A'; // conferido em 29/11/2026
 
 function dataBR(d) {
   const p = new Intl.DateTimeFormat('pt-BR', { timeZone: 'America/Sao_Paulo', day: '2-digit', month: '2-digit', year: 'numeric' }).formatToParts(d);
@@ -108,12 +112,23 @@ async function lerAvisos() {
   } catch (err) { return { ok: false, motivo: 'fonte_inacessivel', erro: erroTxt(err) }; }
 }
 
+async function lerCamera() {
+  try {
+    const html = await buscar(CAMERA_PAGINA, false, 15000);
+    const m = html.match(/youtube(?:-nocookie)?\.com\/embed\/([A-Za-z0-9_-]{11})/);
+    if (!m) throw new Error('codigo do video nao encontrado');
+    return { ok: true, videoId: m[1], pagina: CAMERA_PAGINA };
+  } catch (err) { return { ok: false, motivo: 'fonte_inacessivel', erro: erroTxt(err), pagina: CAMERA_PAGINA }; }
+}
 
 async function main() {
   const agora = new Date();
   let anterior = null;
   try { anterior = JSON.parse(fs.readFileSync('dados.json', 'utf8')); } catch {}
-  const [estacoes, avisos] = await Promise.all([lerRio(agora), lerAvisos()]);
+  const [estacoes, avisos, camera0] = await Promise.all([lerRio(agora), lerAvisos(), lerCamera()]);
+  // Se a página da câmera falhar, mantém o último código bom (ou o padrão).
+  const camera = camera0.ok ? camera0
+    : { ...camera0, videoId: (anterior && anterior.camera && anterior.camera.videoId) || CAMERA_PADRAO };
   // Se uma estação falhar agora, mantém a última leitura boa (com o horário dela).
   // A página calcula a idade e avisa quando passar de 3 h: nunca vira "dado atual".
   for (let i = 0; i < estacoes.length; i++) {
@@ -122,12 +137,13 @@ async function main() {
     const velha = (anterior.estacoes || []).find((x) => x.codigo === e.codigo && x.ok);
     if (velha) estacoes[i] = { ...velha, cotas: e.cotas, nota: e.nota, falhaUltimaColeta: e.erro || e.motivo };
   }
-  const saida = { consultadoEm: agora.toISOString(), estacoes, avisos: avisos.ok || !anterior ? avisos : anterior.avisos };
+  const saida = { consultadoEm: agora.toISOString(), estacoes, avisos: avisos.ok || !anterior ? avisos : anterior.avisos, camera };
   fs.writeFileSync('dados.json', JSON.stringify(saida, null, 1));
   for (const e of estacoes) {
     if (e.falhaUltimaColeta) console.log(e.nome, `FALHOU AGORA (${e.falhaUltimaColeta}); mantida leitura anterior de ${e.leituraEm}`);
     else console.log(e.nome, e.ok ? `${e.nivelCm} cm em ${e.leituraEm}` : `FALHOU: ${e.erro || e.motivo}`, `(${e.duracaoMs} ms)`);
   }
+  console.log('Câmera:', camera.ok ? camera.videoId : `FALHOU (${camera.erro}); usando ${camera.videoId}`);
   console.log('INMET:', avisos.ok ? `${avisos.avisos.length} aviso(s) para Lajeado` : 'FALHOU ' + avisos.erro);
 }
 if (require.main === module) main();
