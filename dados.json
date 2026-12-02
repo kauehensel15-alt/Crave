@@ -1,5 +1,5 @@
 {
- "consultadoEm": "2026-12-01T06:08:32.632Z",
+ "consultadoEm": "2026-12-02T02:30:30.817Z",
  "estacoes": [
   {
    "codigo": "86879300",
@@ -11,12 +11,12 @@
     "inundacao": 1900
    },
    "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=30/11/2026&dataFim=02/12/2026",
-   "duracaoMs": 6690,
+   "duracaoMs": 853,
    "ok": true,
-   "nivelCm": 1288,
-   "leituraEm": "2026-12-01T05:45:00.000Z",
-   "variacao1hCm": -3,
-   "chuva24hMm": 0
+   "nivelCm": 1287,
+   "leituraEm": "2026-12-02T02:00:00.000Z",
+   "variacao1hCm": -7,
+   "chuva24hMm": 22.4
   },
   {
    "codigo": "86720000",
@@ -28,12 +28,12 @@
     "inundacao": 1200
    },
    "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86720000&dataInicio=30/11/2026&dataFim=02/12/2026",
-   "duracaoMs": 7707,
+   "duracaoMs": 3155,
    "ok": true,
-   "nivelCm": 245,
-   "leituraEm": "2026-12-01T05:45:00.000Z",
-   "variacao1hCm": 7,
-   "chuva24hMm": 0
+   "nivelCm": 123,
+   "leituraEm": "2026-12-02T02:00:00.000Z",
+   "variacao1hCm": 12,
+   "chuva24hMm": 5
   },
   {
    "codigo": "86510000",
@@ -46,12 +46,12 @@
    },
    "nota": "Cota de atenção de Muçum ainda a confirmar com o SGB: o gráfico do boletim usa 500 cm, e o texto já citou 600 cm.",
    "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86510000&dataInicio=30/11/2026&dataFim=02/12/2026",
-   "duracaoMs": 9456,
+   "duracaoMs": 829,
    "ok": true,
-   "nivelCm": 381,
-   "leituraEm": "2026-12-01T05:45:00.000Z",
-   "variacao1hCm": -6,
-   "chuva24hMm": 0
+   "nivelCm": 340,
+   "leituraEm": "2026-12-02T02:00:00.000Z",
+   "variacao1hCm": 62,
+   "chuva24hMm": 6.6
   },
   {
    "codigo": "86472600",
@@ -63,12 +63,12 @@
     "inundacao": 1500
    },
    "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86472600&dataInicio=30/11/2026&dataFim=02/12/2026",
-   "duracaoMs": 7268,
+   "duracaoMs": 844,
    "ok": true,
-   "nivelCm": 385,
-   "leituraEm": "2026-12-01T05:45:00.000Z",
-   "variacao1hCm": -8,
-   "chuva24hMm": 3.8
+   "nivelCm": 402,
+   "leituraEm": "2026-12-02T01:45:00.000Z",
+   "variacao1hCm": 3,
+   "chuva24hMm": 8
   }
  ],
  "avisos": {
@@ -77,18 +77,8 @@
    {
     "grupo": "hoje",
     "descricao": "Tempestade",
-    "severidade": "Perigo Potencial",
-    "inicio": "2026-12-01T00:00:00.000Z 00:00",
-    "fim": "2026-12-01T00:00:00.000Z 23:59",
-    "municipios": [
-     "Lajeado"
-    ]
-   },
-   {
-    "grupo": "hoje",
-    "descricao": "Tempestade",
     "severidade": "Perigo",
-    "inicio": "2026-12-01T00:00:00.000Z 09:07",
+    "inicio": "2026-12-01T00:00:00.000Z 09:28",
     "fim": "2026-12-01T00:00:00.000Z 23:59",
     "municipios": [
      "Lajeado"
@@ -97,9 +87,9 @@
    {
     "grupo": "futuro",
     "descricao": "Tempestade",
-    "severidade": "Perigo Potencial",
-    "inicio": "2026-12-02T00:00:00.000Z 09:15",
-    "fim": "2026-12-02T00:00:00.000Z 23:59",
+    "severidade": "Perigo",
+    "inicio": "2026-12-02T00:00:00.000Z 00:00",
+    "fim": "2026-12-02T00:00:00.000Z 08:00",
     "municipios": [
      "Lajeado"
     ]
