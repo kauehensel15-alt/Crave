@@ -1,5 +1,5 @@
 {
- "consultadoEm": "2026-12-13T00:25:08.984Z",
+ "consultadoEm": "2026-12-13T13:44:09.905Z",
  "estacoes": [
   {
    "codigo": "86879300",
@@ -16,7 +16,8 @@
    "nivelCm": 1296,
    "leituraEm": "2026-12-13T00:00:00.000Z",
    "variacao1hCm": 0,
-   "chuva24hMm": 0.6
+   "chuva24hMm": 0.6,
+   "falhaUltimaColeta": "HTTP 504"
   },
   {
    "codigo": "86720000",
@@ -33,7 +34,8 @@
    "nivelCm": 122,
    "leituraEm": "2026-12-13T00:00:00.000Z",
    "variacao1hCm": -7,
-   "chuva24hMm": 1.8
+   "chuva24hMm": 1.8,
+   "falhaUltimaColeta": "HTTP 504"
   },
   {
    "codigo": "86510000",
@@ -51,7 +53,8 @@
    "nivelCm": 199,
    "leituraEm": "2026-12-13T00:00:00.000Z",
    "variacao1hCm": -8,
-   "chuva24hMm": 4.6
+   "chuva24hMm": 4.6,
+   "falhaUltimaColeta": "HTTP 504"
   },
   {
    "codigo": "86472600",
@@ -68,7 +71,8 @@
    "nivelCm": 250,
    "leituraEm": "2026-12-12T23:45:00.000Z",
    "variacao1hCm": 16,
-   "chuva24hMm": 1.6
+   "chuva24hMm": 1.6,
+   "falhaUltimaColeta": "HTTP 504"
   }
  ],
  "avisos": {
@@ -78,37 +82,17 @@
     "grupo": "hoje",
     "descricao": "Tempestade",
     "severidade": "Perigo Potencial",
-    "inicio": "2026-12-12T00:00:00.000Z 00:01",
-    "fim": "2026-12-12T00:00:00.000Z 23:59",
-    "municipios": [
-     "Lajeado"
-    ]
-   },
-   {
-    "grupo": "futuro",
-    "descricao": "Tempestade",
-    "severidade": "Perigo Potencial",
-    "inicio": "2026-12-14T00:00:00.000Z 00:00",
+    "inicio": "2026-12-13T00:00:00.000Z 08:35",
     "fim": "2026-12-14T00:00:00.000Z 23:59",
     "municipios": [
      "Lajeado"
     ]
    },
    {
-    "grupo": "futuro",
+    "grupo": "hoje",
     "descricao": "Tempestade",
     "severidade": "Perigo",
-    "inicio": "2026-12-13T00:00:00.000Z 00:01",
-    "fim": "2026-12-13T00:00:00.000Z 23:59",
-    "municipios": [
-     "Lajeado"
-    ]
-   },
-   {
-    "grupo": "futuro",
-    "descricao": "Tempestade",
-    "severidade": "Perigo Potencial",
-    "inicio": "2026-12-13T00:00:00.000Z 00:00",
+    "inicio": "2026-12-13T00:00:00.000Z 08:45",
     "fim": "2026-12-13T00:00:00.000Z 23:59",
     "municipios": [
      "Lajeado"
@@ -120,6 +104,26 @@
     "severidade": "Perigo",
     "inicio": "2026-12-14T00:00:00.000Z 00:00",
     "fim": "2026-12-14T00:00:00.000Z 12:00",
+    "municipios": [
+     "Lajeado"
+    ]
+   },
+   {
+    "grupo": "futuro",
+    "descricao": "Tempestade",
+    "severidade": "Perigo Potencial",
+    "inicio": "2026-12-13T00:00:00.000Z 08:35",
+    "fim": "2026-12-14T00:00:00.000Z 23:59",
+    "municipios": [
+     "Lajeado"
+    ]
+   },
+   {
+    "grupo": "futuro",
+    "descricao": "Tempestade",
+    "severidade": "Perigo Potencial",
+    "inicio": "2026-12-15T00:00:00.000Z 00:01",
+    "fim": "2026-12-15T00:00:00.000Z 23:59",
     "municipios": [
      "Lajeado"
     ]
