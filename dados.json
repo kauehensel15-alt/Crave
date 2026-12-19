@@ -1,5 +1,5 @@
 {
- "consultadoEm": "2026-12-19T20:58:03.977Z",
+ "consultadoEm": "2026-12-19T23:48:28.810Z",
  "estacoes": [
   {
    "codigo": "86879300",
@@ -11,11 +11,11 @@
     "inundacao": 1900
    },
    "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=18/12/2026&dataFim=20/12/2026",
-   "duracaoMs": 1101,
+   "duracaoMs": 1051,
    "ok": true,
-   "nivelCm": 1293,
-   "leituraEm": "2026-12-19T20:30:00.000Z",
-   "variacao1hCm": -8,
+   "nivelCm": 1286,
+   "leituraEm": "2026-12-19T23:15:00.000Z",
+   "variacao1hCm": -4,
    "chuva24hMm": 3.6
   },
   {
@@ -28,11 +28,11 @@
     "inundacao": 1200
    },
    "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86720000&dataInicio=18/12/2026&dataFim=20/12/2026",
-   "duracaoMs": 1246,
+   "duracaoMs": 1078,
    "ok": true,
-   "nivelCm": 154,
-   "leituraEm": "2026-12-19T20:30:00.000Z",
-   "variacao1hCm": -12,
+   "nivelCm": 129,
+   "leituraEm": "2026-12-19T23:15:00.000Z",
+   "variacao1hCm": -9,
    "chuva24hMm": 9.8
   },
   {
@@ -46,11 +46,11 @@
    },
    "nota": "Cota de atenção de Muçum ainda a confirmar com o SGB: o gráfico do boletim usa 500 cm, e o texto já citou 600 cm.",
    "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86510000&dataInicio=18/12/2026&dataFim=20/12/2026",
-   "duracaoMs": 1542,
+   "duracaoMs": 1313,
    "ok": true,
-   "nivelCm": 218,
-   "leituraEm": "2026-12-19T20:30:00.000Z",
-   "variacao1hCm": -12,
+   "nivelCm": 193,
+   "leituraEm": "2026-12-19T23:15:00.000Z",
+   "variacao1hCm": -7,
    "chuva24hMm": 8.2
   },
   {
@@ -63,11 +63,11 @@
     "inundacao": 1500
    },
    "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86472600&dataInicio=18/12/2026&dataFim=20/12/2026",
-   "duracaoMs": 1305,
+   "duracaoMs": 1249,
    "ok": true,
-   "nivelCm": 218,
-   "leituraEm": "2026-12-19T20:45:00.000Z",
-   "variacao1hCm": -4,
+   "nivelCm": 217,
+   "leituraEm": "2026-12-19T22:45:00.000Z",
+   "variacao1hCm": 1,
    "chuva24hMm": 13.4
   }
  ],
