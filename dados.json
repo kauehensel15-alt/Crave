@@ -1,5 +1,5 @@
 {
- "consultadoEm": "2026-12-22T07:04:13.484Z",
+ "consultadoEm": "2026-12-22T14:59:53.631Z",
  "estacoes": [
   {
    "codigo": "86879300",
@@ -16,7 +16,8 @@
    "nivelCm": 1298,
    "leituraEm": "2026-12-22T06:45:00.000Z",
    "variacao1hCm": 9,
-   "chuva24hMm": 0
+   "chuva24hMm": 0,
+   "falhaUltimaColeta": "ECONNREFUSED"
   },
   {
    "codigo": "86720000",
@@ -33,7 +34,8 @@
    "nivelCm": 231,
    "leituraEm": "2026-12-22T06:45:00.000Z",
    "variacao1hCm": -6,
-   "chuva24hMm": 2.2
+   "chuva24hMm": 2.2,
+   "falhaUltimaColeta": "ECONNREFUSED"
   },
   {
    "codigo": "86510000",
@@ -51,7 +53,8 @@
    "nivelCm": 348,
    "leituraEm": "2026-12-22T06:45:00.000Z",
    "variacao1hCm": -9,
-   "chuva24hMm": 0
+   "chuva24hMm": 0,
+   "falhaUltimaColeta": "ECONNREFUSED"
   },
   {
    "codigo": "86472600",
@@ -68,7 +71,8 @@
    "nivelCm": 356,
    "leituraEm": "2026-12-22T06:45:00.000Z",
    "variacao1hCm": -6,
-   "chuva24hMm": 0
+   "chuva24hMm": 0,
+   "falhaUltimaColeta": "ECONNREFUSED"
   }
  ],
  "avisos": {
