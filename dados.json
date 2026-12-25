@@ -1,5 +1,5 @@
 {
- "consultadoEm": "2026-12-25T00:36:59.635Z",
+ "consultadoEm": "2026-12-25T07:00:28.238Z",
  "estacoes": [
   {
    "codigo": "86879300",
@@ -10,13 +10,13 @@
     "alerta": 1700,
     "inundacao": 1900
    },
-   "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=23/12/2026&dataFim=25/12/2026",
-   "duracaoMs": 1300,
+   "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=24/12/2026&dataFim=26/12/2026",
+   "duracaoMs": 1001,
    "ok": true,
-   "nivelCm": 1286,
-   "leituraEm": "2026-12-25T00:15:00.000Z",
-   "variacao1hCm": -3,
-   "chuva24hMm": 6.8
+   "nivelCm": 1258,
+   "leituraEm": "2026-12-25T06:30:00.000Z",
+   "variacao1hCm": -6,
+   "chuva24hMm": 11.6
   },
   {
    "codigo": "86720000",
@@ -27,12 +27,12 @@
     "alerta": 900,
     "inundacao": 1200
    },
-   "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86720000&dataInicio=23/12/2026&dataFim=25/12/2026",
-   "duracaoMs": 1576,
+   "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86720000&dataInicio=24/12/2026&dataFim=26/12/2026",
+   "duracaoMs": 1049,
    "ok": true,
-   "nivelCm": 78,
-   "leituraEm": "2026-12-25T00:15:00.000Z",
-   "variacao1hCm": -9,
+   "nivelCm": 118,
+   "leituraEm": "2026-12-25T06:30:00.000Z",
+   "variacao1hCm": 35,
    "chuva24hMm": 0
   },
   {
@@ -45,12 +45,12 @@
     "inundacao": 1800
    },
    "nota": "Cota de atenção de Muçum ainda a confirmar com o SGB: o gráfico do boletim usa 500 cm, e o texto já citou 600 cm.",
-   "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86510000&dataInicio=23/12/2026&dataFim=25/12/2026",
-   "duracaoMs": 1016,
+   "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86510000&dataInicio=24/12/2026&dataFim=26/12/2026",
+   "duracaoMs": 3339,
    "ok": true,
-   "nivelCm": 136,
-   "leituraEm": "2026-12-25T00:15:00.000Z",
-   "variacao1hCm": -7,
+   "nivelCm": 289,
+   "leituraEm": "2026-12-25T06:30:00.000Z",
+   "variacao1hCm": 14,
    "chuva24hMm": 0
   },
   {
@@ -62,13 +62,13 @@
     "alerta": 900,
     "inundacao": 1500
    },
-   "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86472600&dataInicio=23/12/2026&dataFim=25/12/2026",
-   "duracaoMs": 1071,
+   "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86472600&dataInicio=24/12/2026&dataFim=26/12/2026",
+   "duracaoMs": 974,
    "ok": true,
-   "nivelCm": 208,
-   "leituraEm": "2026-12-24T23:45:00.000Z",
-   "variacao1hCm": 39,
-   "chuva24hMm": 0
+   "nivelCm": 316,
+   "leituraEm": "2026-12-25T06:45:00.000Z",
+   "variacao1hCm": -7,
+   "chuva24hMm": 0.4
   }
  ],
  "avisos": {
