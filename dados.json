@@ -1,5 +1,5 @@
 {
- "consultadoEm": "2026-12-26T00:25:05.324Z",
+ "consultadoEm": "2026-12-26T06:27:53.406Z",
  "estacoes": [
   {
    "codigo": "86879300",
@@ -16,7 +16,8 @@
    "nivelCm": 1290,
    "leituraEm": "2026-12-26T00:00:00.000Z",
    "variacao1hCm": -4,
-   "chuva24hMm": 4.8
+   "chuva24hMm": 4.8,
+   "falhaUltimaColeta": "HTTP 504"
   },
   {
    "codigo": "86720000",
@@ -33,7 +34,8 @@
    "nivelCm": 84,
    "leituraEm": "2026-12-26T00:00:00.000Z",
    "variacao1hCm": -7,
-   "chuva24hMm": 0
+   "chuva24hMm": 0,
+   "falhaUltimaColeta": "HTTP 504"
   },
   {
    "codigo": "86510000",
@@ -51,7 +53,8 @@
    "nivelCm": 152,
    "leituraEm": "2026-12-26T00:00:00.000Z",
    "variacao1hCm": -7,
-   "chuva24hMm": 0
+   "chuva24hMm": 0,
+   "falhaUltimaColeta": "HTTP 504"
   },
   {
    "codigo": "86472600",
@@ -68,7 +71,8 @@
    "nivelCm": 183,
    "leituraEm": "2026-12-25T23:45:00.000Z",
    "variacao1hCm": 1,
-   "chuva24hMm": 0.4
+   "chuva24hMm": 0.4,
+   "falhaUltimaColeta": "HTTP 504"
   }
  ],
  "avisos": {
@@ -78,18 +82,8 @@
     "grupo": "hoje",
     "descricao": "Tempestade",
     "severidade": "Perigo Potencial",
-    "inicio": "2026-12-25T00:00:00.000Z 09:07",
-    "fim": "2026-12-25T00:00:00.000Z 23:59",
-    "municipios": [
-     "Lajeado"
-    ]
-   },
-   {
-    "grupo": "hoje",
-    "descricao": "Tempestade",
-    "severidade": "Perigo",
-    "inicio": "2026-12-25T00:00:00.000Z 09:00",
-    "fim": "2026-12-25T00:00:00.000Z 23:59",
+    "inicio": "2026-12-26T00:00:00.000Z 00:00",
+    "fim": "2026-12-26T00:00:00.000Z 23:59",
     "municipios": [
      "Lajeado"
     ]
@@ -100,16 +94,6 @@
     "severidade": "Perigo Potencial",
     "inicio": "2026-12-28T00:00:00.000Z 00:00",
     "fim": "2026-12-28T00:00:00.000Z 23:59",
-    "municipios": [
-     "Lajeado"
-    ]
-   },
-   {
-    "grupo": "futuro",
-    "descricao": "Tempestade",
-    "severidade": "Perigo Potencial",
-    "inicio": "2026-12-26T00:00:00.000Z 00:00",
-    "fim": "2026-12-26T00:00:00.000Z 23:59",
     "municipios": [
      "Lajeado"
     ]
