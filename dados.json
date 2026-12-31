@@ -1,5 +1,5 @@
 {
- "consultadoEm": "2026-12-31T03:27:17.125Z",
+ "consultadoEm": "2026-12-31T11:28:02.996Z",
  "estacoes": [
   {
    "codigo": "86879300",
@@ -11,12 +11,12 @@
     "inundacao": 1900
    },
    "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=30/12/2026&dataFim=01/01/2027",
-   "duracaoMs": 1024,
+   "duracaoMs": 1002,
    "ok": true,
-   "nivelCm": 1547,
-   "leituraEm": "2026-12-31T03:00:00.000Z",
-   "variacao1hCm": 6,
-   "chuva24hMm": 9.2
+   "nivelCm": 1583,
+   "leituraEm": "2026-12-31T11:00:00.000Z",
+   "variacao1hCm": 7,
+   "chuva24hMm": 5.2
   },
   {
    "codigo": "86720000",
@@ -28,12 +28,12 @@
     "inundacao": 1200
    },
    "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86720000&dataInicio=30/12/2026&dataFim=01/01/2027",
-   "duracaoMs": 1103,
+   "duracaoMs": 937,
    "ok": true,
-   "nivelCm": 593,
-   "leituraEm": "2026-12-31T03:00:00.000Z",
-   "variacao1hCm": -6,
-   "chuva24hMm": 52.6
+   "nivelCm": 641,
+   "leituraEm": "2026-12-31T11:00:00.000Z",
+   "variacao1hCm": -7,
+   "chuva24hMm": 24
   },
   {
    "codigo": "86510000",
@@ -46,12 +46,12 @@
    },
    "nota": "Cota de atenção de Muçum ainda a confirmar com o SGB: o gráfico do boletim usa 500 cm, e o texto já citou 600 cm.",
    "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86510000&dataInicio=30/12/2026&dataFim=01/01/2027",
-   "duracaoMs": 976,
+   "duracaoMs": 930,
    "ok": true,
-   "nivelCm": 743,
-   "leituraEm": "2026-12-31T03:00:00.000Z",
-   "variacao1hCm": 7,
-   "chuva24hMm": 32.6
+   "nivelCm": 792,
+   "leituraEm": "2026-12-31T11:00:00.000Z",
+   "variacao1hCm": -10,
+   "chuva24hMm": 19.8
   },
   {
    "codigo": "86472600",
@@ -63,12 +63,12 @@
     "inundacao": 1500
    },
    "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86472600&dataInicio=30/12/2026&dataFim=01/01/2027",
-   "duracaoMs": 1185,
+   "duracaoMs": 864,
    "ok": true,
-   "nivelCm": 712,
-   "leituraEm": "2026-12-31T02:45:00.000Z",
-   "variacao1hCm": 20,
-   "chuva24hMm": 29.2
+   "nivelCm": 731,
+   "leituraEm": "2026-12-31T10:45:00.000Z",
+   "variacao1hCm": -11,
+   "chuva24hMm": 15.4
   }
  ],
  "avisos": {
