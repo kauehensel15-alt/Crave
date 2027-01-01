@@ -1,5 +1,5 @@
 {
- "consultadoEm": "2027-01-01T15:43:11.901Z",
+ "consultadoEm": "2027-01-01T21:50:43.335Z",
  "estacoes": [
   {
    "codigo": "86879300",
@@ -11,11 +11,11 @@
     "inundacao": 1900
    },
    "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=31/12/2026&dataFim=02/01/2027",
-   "duracaoMs": 1061,
+   "duracaoMs": 1326,
    "ok": true,
-   "nivelCm": 1445,
-   "leituraEm": "2027-01-01T15:30:00.000Z",
-   "variacao1hCm": -6,
+   "nivelCm": 1396,
+   "leituraEm": "2027-01-01T21:30:00.000Z",
+   "variacao1hCm": -7,
    "chuva24hMm": 0
   },
   {
@@ -28,11 +28,11 @@
     "inundacao": 1200
    },
    "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86720000&dataInicio=31/12/2026&dataFim=02/01/2027",
-   "duracaoMs": 997,
+   "duracaoMs": 1522,
    "ok": true,
-   "nivelCm": 407,
-   "leituraEm": "2027-01-01T15:30:00.000Z",
-   "variacao1hCm": -16,
+   "nivelCm": 352,
+   "leituraEm": "2027-01-01T21:30:00.000Z",
+   "variacao1hCm": -3,
    "chuva24hMm": 0
   },
   {
@@ -46,11 +46,11 @@
    },
    "nota": "Cota de atenção de Muçum ainda a confirmar com o SGB: o gráfico do boletim usa 500 cm, e o texto já citou 600 cm.",
    "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86510000&dataInicio=31/12/2026&dataFim=02/01/2027",
-   "duracaoMs": 1259,
+   "duracaoMs": 1053,
    "ok": true,
-   "nivelCm": 536,
-   "leituraEm": "2027-01-01T15:15:00.000Z",
-   "variacao1hCm": -21,
+   "nivelCm": 490,
+   "leituraEm": "2027-01-01T21:15:00.000Z",
+   "variacao1hCm": -4,
    "chuva24hMm": 0
   },
   {
@@ -63,11 +63,11 @@
     "inundacao": 1500
    },
    "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86472600&dataInicio=31/12/2026&dataFim=02/01/2027",
-   "duracaoMs": 1034,
+   "duracaoMs": 1157,
    "ok": true,
-   "nivelCm": 506,
-   "leituraEm": "2027-01-01T13:45:00.000Z",
-   "variacao1hCm": -27,
+   "nivelCm": 487,
+   "leituraEm": "2027-01-01T20:45:00.000Z",
+   "variacao1hCm": 0,
    "chuva24hMm": 0
   }
  ],
