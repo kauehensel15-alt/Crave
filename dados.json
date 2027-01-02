@@ -1,5 +1,5 @@
 {
- "consultadoEm": "2027-01-02T09:30:11.473Z",
+ "consultadoEm": "2027-01-02T16:36:48.122Z",
  "estacoes": [
   {
    "codigo": "86879300",
@@ -11,11 +11,11 @@
     "inundacao": 1900
    },
    "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=01/01/2027&dataFim=03/01/2027",
-   "duracaoMs": 2120,
+   "duracaoMs": 1722,
    "ok": true,
-   "nivelCm": 1391,
-   "leituraEm": "2027-01-02T09:00:00.000Z",
-   "variacao1hCm": -1,
+   "nivelCm": 1359,
+   "leituraEm": "2027-01-02T16:15:00.000Z",
+   "variacao1hCm": 0,
    "chuva24hMm": 0
   },
   {
@@ -28,11 +28,11 @@
     "inundacao": 1200
    },
    "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86720000&dataInicio=01/01/2027&dataFim=03/01/2027",
-   "duracaoMs": 2014,
+   "duracaoMs": 1938,
    "ok": true,
-   "nivelCm": 359,
-   "leituraEm": "2027-01-02T09:00:00.000Z",
-   "variacao1hCm": -5,
+   "nivelCm": 316,
+   "leituraEm": "2027-01-02T16:15:00.000Z",
+   "variacao1hCm": -6,
    "chuva24hMm": 0
   },
   {
@@ -46,11 +46,11 @@
    },
    "nota": "Cota de atenção de Muçum ainda a confirmar com o SGB: o gráfico do boletim usa 500 cm, e o texto já citou 600 cm.",
    "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86510000&dataInicio=01/01/2027&dataFim=03/01/2027",
-   "duracaoMs": 3832,
+   "duracaoMs": 2564,
    "ok": true,
-   "nivelCm": 501,
-   "leituraEm": "2027-01-02T09:00:00.000Z",
-   "variacao1hCm": -8,
+   "nivelCm": 437,
+   "leituraEm": "2027-01-02T16:15:00.000Z",
+   "variacao1hCm": -17,
    "chuva24hMm": 0
   },
   {
@@ -63,17 +63,38 @@
     "inundacao": 1500
    },
    "fonteUrl": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86472600&dataInicio=01/01/2027&dataFim=03/01/2027",
-   "duracaoMs": 985,
+   "duracaoMs": 1007,
    "ok": true,
-   "nivelCm": 498,
-   "leituraEm": "2027-01-02T07:45:00.000Z",
-   "variacao1hCm": -7,
+   "nivelCm": 400,
+   "leituraEm": "2027-01-02T15:45:00.000Z",
+   "variacao1hCm": -24,
    "chuva24hMm": 0
   }
  ],
  "avisos": {
   "ok": true,
-  "avisos": []
+  "avisos": [
+   {
+    "grupo": "futuro",
+    "descricao": "Tempestade",
+    "severidade": "Perigo Potencial",
+    "inicio": "2027-01-03T00:00:00.000Z 00:00",
+    "fim": "2027-01-03T00:00:00.000Z 23:59",
+    "municipios": [
+     "Lajeado"
+    ]
+   },
+   {
+    "grupo": "futuro",
+    "descricao": "Tempestade",
+    "severidade": "Perigo Potencial",
+    "inicio": "2027-01-04T00:00:00.000Z 00:00",
+    "fim": "2027-01-05T00:00:00.000Z 23:59",
+    "municipios": [
+     "Lajeado"
+    ]
+   }
+  ]
  },
  "camera": {
   "ok": true,
